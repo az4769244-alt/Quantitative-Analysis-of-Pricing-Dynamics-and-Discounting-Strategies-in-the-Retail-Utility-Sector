@@ -1,0 +1,2 @@
+# Quantitative-Analysis-of-Pricing-Dynamics-and-Discounting-Strategies-in-the-Retail-Utility-Sector
+This title describes a numbers-based study of how utility retailers, such as electricity sellers, set prices and offer discounts. It examines how prices shift over time and vary between providers. It also measures how discounts attract or keep customers. The goal is to help firms and regulators set smarter, fairer pricing.
